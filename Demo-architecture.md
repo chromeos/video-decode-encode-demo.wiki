@@ -1,4 +1,4 @@
-This project is designed as a proof-of-concept demo to illustrate the different building blocks a video editing app might need. There are design decisions made to illustrate concepts that may not make sense for production apps, for example audio buffers are copied in order to illustrate how to separate them from the decode process and apply separate audio filters, etc. A production app may wish to avoid this copy.
+This project is designed as a proof-of-concept demo to illustrate the different building blocks a video editing app might need. There are design decisions made to illustrate concepts that may not make sense for production apps, for example audio buffers are copied in order to illustrate how to separate them from the decode process and apply separate audio filters, etc. - a production app may wish to avoid this copy.
 
 Below is a brief overview of the architecture to help orient you exploring the code.
 
